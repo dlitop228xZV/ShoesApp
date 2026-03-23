@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="ShoeStoreDB" Class="ShoesDataClassesDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=DESKTOP-51CEDBV\SQLEXPRESS;Initial Catalog=ShoeStoreDB;Integrated Security=True;Encrypt=True;Trust Server Certificate=True" SettingsObjectName="ShoesApp.Properties.Settings" SettingsPropertyName="ShoeStoreDBConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.Categories" Member="Categories">
+    <Type Name="Categories">
+      <Column Name="CategoryID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CategoryName" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Association Name="Categories_Products" Member="Products" ThisKey="CategoryID" OtherKey="CategoryID" Type="Products" />
+      <Association Name="Categories_Products1" Member="Products1" ThisKey="CategoryID" OtherKey="CategoryID" Type="Products" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Users" Member="Users">
+    <Type Name="Users">
+      <Column Name="UserID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="FullName" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+      <Column Name="Login" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="PasswordHash" Type="System.String" DbType="NVarChar(255) NOT NULL" CanBeNull="false" />
+      <Column Name="RoleID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="Users_Orders" Member="Orders" ThisKey="UserID" OtherKey="ClientID" Type="Orders" />
+      <Association Name="Users_Orders1" Member="Orders1" ThisKey="UserID" OtherKey="ClientID" Type="Orders" />
+      <Association Name="Roles_Users" Member="Roles" ThisKey="RoleID" OtherKey="RoleID" Type="Roles" IsForeignKey="true" />
+      <Association Name="Roles_Users1" Member="Roles1" ThisKey="RoleID" OtherKey="RoleID" Type="Roles" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Manufacturers" Member="Manufacturers">
+    <Type Name="Manufacturers">
+      <Column Name="ManufacturerID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ManufacturerName" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Association Name="Manufacturers_Products" Member="Products" ThisKey="ManufacturerID" OtherKey="ManufacturerID" Type="Products" />
+      <Association Name="Manufacturers_Products1" Member="Products1" ThisKey="ManufacturerID" OtherKey="ManufacturerID" Type="Products" />
+    </Type>
+  </Table>
+  <Table Name="dbo.OrderItems" Member="OrderItems">
+    <Type Name="OrderItems">
+      <Column Name="OrderItemID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OrderID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ProductID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Quantity" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="Orders_OrderItems" Member="Orders" ThisKey="OrderID" OtherKey="OrderID" Type="Orders" IsForeignKey="true" />
+      <Association Name="Orders_OrderItems1" Member="Orders1" ThisKey="OrderID" OtherKey="OrderID" Type="Orders" IsForeignKey="true" />
+      <Association Name="Products_OrderItems" Member="Products" ThisKey="ProductID" OtherKey="ProductID" Type="Products" IsForeignKey="true" />
+      <Association Name="Products_OrderItems1" Member="Products1" ThisKey="ProductID" OtherKey="ProductID" Type="Products" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Orders" Member="Orders">
+    <Type Name="Orders">
+      <Column Name="OrderID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="OrderNumber" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="OrderDate" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="DeliveryDate" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="PickupPointID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ClientID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ReceiveCode" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="OrderStatus" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Association Name="Orders_OrderItems" Member="OrderItems" ThisKey="OrderID" OtherKey="OrderID" Type="OrderItems" />
+      <Association Name="Orders_OrderItems1" Member="OrderItems1" ThisKey="OrderID" OtherKey="OrderID" Type="OrderItems" />
+      <Association Name="Users_Orders" Member="Users" ThisKey="ClientID" OtherKey="UserID" Type="Users" IsForeignKey="true" />
+      <Association Name="Users_Orders1" Member="Users1" ThisKey="ClientID" OtherKey="UserID" Type="Users" IsForeignKey="true" />
+      <Association Name="PickupPoints_Orders" Member="PickupPoints" ThisKey="PickupPointID" OtherKey="PointID" Type="PickupPoints" IsForeignKey="true" />
+      <Association Name="PickupPoints_Orders1" Member="PickupPoints1" ThisKey="PickupPointID" OtherKey="PointID" Type="PickupPoints" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PickupPoints" Member="PickupPoints">
+    <Type Name="PickupPoints">
+      <Column Name="PointID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(500) NOT NULL" CanBeNull="false" />
+      <Association Name="PickupPoints_Orders" Member="Orders" ThisKey="PointID" OtherKey="PickupPointID" Type="Orders" />
+      <Association Name="PickupPoints_Orders1" Member="Orders1" ThisKey="PointID" OtherKey="PickupPointID" Type="Orders" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Products" Member="Products">
+    <Type Name="Products">
+      <Column Name="ProductID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ArticleNumber" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="ProductName" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="Unit" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="Price" Type="System.Decimal" DbType="Decimal(10,2) NOT NULL" CanBeNull="false" />
+      <Column Name="SupplierID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ManufacturerID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CategoryID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DiscountPercent" Type="System.Decimal" DbType="Decimal(5,2)" CanBeNull="true" />
+      <Column Name="StockQuantity" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="PhotoPath" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Association Name="Products_OrderItems" Member="OrderItems" ThisKey="ProductID" OtherKey="ProductID" Type="OrderItems" />
+      <Association Name="Products_OrderItems1" Member="OrderItems1" ThisKey="ProductID" OtherKey="ProductID" Type="OrderItems" />
+      <Association Name="Categories_Products" Member="Categories" ThisKey="CategoryID" OtherKey="CategoryID" Type="Categories" IsForeignKey="true" />
+      <Association Name="Manufacturers_Products" Member="Manufacturers" ThisKey="ManufacturerID" OtherKey="ManufacturerID" Type="Manufacturers" IsForeignKey="true" />
+      <Association Name="Categories_Products1" Member="Categories1" ThisKey="CategoryID" OtherKey="CategoryID" Type="Categories" IsForeignKey="true" />
+      <Association Name="Manufacturers_Products1" Member="Manufacturers1" ThisKey="ManufacturerID" OtherKey="ManufacturerID" Type="Manufacturers" IsForeignKey="true" />
+      <Association Name="Suppliers_Products" Member="Suppliers" ThisKey="SupplierID" OtherKey="SupplierID" Type="Suppliers" IsForeignKey="true" />
+      <Association Name="Suppliers_Products1" Member="Suppliers1" ThisKey="SupplierID" OtherKey="SupplierID" Type="Suppliers" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Roles" Member="Roles">
+    <Type Name="Roles">
+      <Column Name="RoleID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="RoleName" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Association Name="Roles_Users" Member="Users" ThisKey="RoleID" OtherKey="RoleID" Type="Users" />
+      <Association Name="Roles_Users1" Member="Users1" ThisKey="RoleID" OtherKey="RoleID" Type="Users" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Suppliers" Member="Suppliers">
+    <Type Name="Suppliers">
+      <Column Name="SupplierID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="SupplierName" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Association Name="Suppliers_Products" Member="Products" ThisKey="SupplierID" OtherKey="SupplierID" Type="Products" />
+      <Association Name="Suppliers_Products1" Member="Products1" ThisKey="SupplierID" OtherKey="SupplierID" Type="Products" />
+    </Type>
+  </Table>
+</Database>

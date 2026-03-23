@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 14.125" name="ShoesDataClasses">
+  <DataContextMoniker Name="/ShoesDataClassesDataContext" />
+  <nestedChildShapes>
+    <classShape Id="6af854ab-7c69-431c-97da-6db2ddfa19df" absoluteBounds="0.75, 2.75, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/Categories" />
+      <nestedChildShapes>
+        <elementListCompartment Id="49ae1e4c-b310-4059-91c3-ccd6121b7b15" absoluteBounds="0.765, 3.21, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3f8ded16-c923-4102-982c-438bdd7501c5" absoluteBounds="0.75, 9.375, 2, 1.7708968098958344">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/Users" />
+      <nestedChildShapes>
+        <elementListCompartment Id="eb5f3a26-03d8-4e5a-9e4d-b59b2107cd40" absoluteBounds="0.765, 9.835, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="68b6dbac-645b-4f07-8f70-efb5d7b7ad60" absoluteBounds="0.75, 0.75, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/Manufacturers" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b9b605d2-0db1-4f12-b28c-82e34a2aeee3" absoluteBounds="0.765, 1.21, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="57a5db6f-5b62-4c69-9df5-56425966b3e6" absoluteBounds="6.25, 2.5, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/OrderItems" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2df32e49-00f8-4491-a042-6148f652afbe" absoluteBounds="6.265, 2.96, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="007480fd-da9a-4780-b748-cc3878e197d6" absoluteBounds="3.5, 8.125, 2, 2.3478011067708344">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/Orders" />
+      <nestedChildShapes>
+        <elementListCompartment Id="21bdcaf9-4599-4669-98cd-3bf4dfd207d9" absoluteBounds="3.515, 8.585, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f1cd1241-5651-4af5-8fdc-5d3df1619c66" absoluteBounds="0.75, 7.375, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/PickupPoints" />
+      <nestedChildShapes>
+        <elementListCompartment Id="856405e3-4632-4ba6-87d5-56897068e304" absoluteBounds="0.765, 7.835, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" absoluteBounds="3.5, 1.75, 2, 3.1170068359375009">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/Products" />
+      <nestedChildShapes>
+        <elementListCompartment Id="b7272285-0a63-44b8-9a9a-8c50ab11e666" absoluteBounds="3.515, 2.21, 1.9700000000000002, 2.5570068359375" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="180316c1-1bc6-4498-86d6-84fe7ea4b5be" absoluteBounds="1.5, 12.625, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/Roles" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f37f2ab3-e105-4756-a327-06ad0308a983" absoluteBounds="1.5150000000000001, 13.085, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="62578f58-acbf-420e-b4ba-d0faed10b0c4" absoluteBounds="0.75, 4.75, 2, 1.1939925130208344">
+      <DataClassMoniker Name="/ShoesDataClassesDataContext/Suppliers" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0db63f7b-d2de-41fc-9acb-ec3b629461ef" absoluteBounds="0.765, 5.21, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.5 : 9.29890055338542); (7.25 : 9.29890055338542); (7.25 : 4.07859537760417)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Orders/Orders_OrderItems" />
+      <nodes>
+        <classShapeMoniker Id="007480fd-da9a-4780-b748-cc3878e197d6" />
+        <classShapeMoniker Id="57a5db6f-5b62-4c69-9df5-56425966b3e6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 8.68069777669271); (6.7187475 : 8.68069777669271); (6.7187475 : 4.07859537760417)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Orders/Orders_OrderItems1" />
+      <nodes>
+        <classShapeMoniker Id="007480fd-da9a-4780-b748-cc3878e197d6" />
+        <classShapeMoniker Id="57a5db6f-5b62-4c69-9df5-56425966b3e6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 9.92390055338542); (3.5 : 9.92390055338542)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Users/Users_Orders" />
+      <nodes>
+        <classShapeMoniker Id="3f8ded16-c923-4102-982c-438bdd7501c5" />
+        <classShapeMoniker Id="007480fd-da9a-4780-b748-cc3878e197d6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 9.58695027669271); (3.5 : 9.58695027669271)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Users/Users_Orders1" />
+      <nodes>
+        <classShapeMoniker Id="3f8ded16-c923-4102-982c-438bdd7501c5" />
+        <classShapeMoniker Id="007480fd-da9a-4780-b748-cc3878e197d6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 8.34699625651042); (3.5 : 8.34699625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/PickupPoints/PickupPoints_Orders" />
+      <nodes>
+        <classShapeMoniker Id="f1cd1241-5651-4af5-8fdc-5d3df1619c66" />
+        <classShapeMoniker Id="007480fd-da9a-4780-b748-cc3878e197d6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 8.17349812825521); (3.5 : 8.17349812825521)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/PickupPoints/PickupPoints_Orders1" />
+      <nodes>
+        <classShapeMoniker Id="f1cd1241-5651-4af5-8fdc-5d3df1619c66" />
+        <classShapeMoniker Id="007480fd-da9a-4780-b748-cc3878e197d6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 3.28929768880208); (6.25 : 3.28929768880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Products/Products_OrderItems" />
+      <nodes>
+        <classShapeMoniker Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" />
+        <classShapeMoniker Id="57a5db6f-5b62-4c69-9df5-56425966b3e6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 2.83214884440104); (6.25 : 2.83214884440104)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Products/Products_OrderItems1" />
+      <nodes>
+        <classShapeMoniker Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" />
+        <classShapeMoniker Id="57a5db6f-5b62-4c69-9df5-56425966b3e6" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 3.34699625651042); (3.5 : 3.34699625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Categories/Categories_Products" />
+      <nodes>
+        <classShapeMoniker Id="6af854ab-7c69-431c-97da-6db2ddfa19df" />
+        <classShapeMoniker Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 1.2499995); (3.88541416666667 : 1.2499995 : JumpStart); (4.05208083333333 : 1.2499995 : JumpEnd); (4.5 : 1.2499995); (4.5 : 1.75)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Manufacturers/Manufacturers_Products" />
+      <nodes>
+        <classShapeMoniker Id="68b6dbac-645b-4f07-8f70-efb5d7b7ad60" />
+        <classShapeMoniker Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 2.98599812825521); (3.5 : 2.98599812825521)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Categories/Categories_Products1" />
+      <nodes>
+        <classShapeMoniker Id="6af854ab-7c69-431c-97da-6db2ddfa19df" />
+        <classShapeMoniker Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 0.96874725); (3.9687475 : 0.96874725); (3.9687475 : 1.75)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Manufacturers/Manufacturers_Products1" />
+      <nodes>
+        <classShapeMoniker Id="68b6dbac-645b-4f07-8f70-efb5d7b7ad60" />
+        <classShapeMoniker Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.125 : 12.625); (2.125 : 11.1458968098958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Roles/Roles_Users" />
+      <nodes>
+        <classShapeMoniker Id="180316c1-1bc6-4498-86d6-84fe7ea4b5be" />
+        <classShapeMoniker Id="3f8ded16-c923-4102-982c-438bdd7501c5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.5 : 12.625); (2.5 : 11.1458968098958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Roles/Roles_Users1" />
+      <nodes>
+        <classShapeMoniker Id="180316c1-1bc6-4498-86d6-84fe7ea4b5be" />
+        <classShapeMoniker Id="3f8ded16-c923-4102-982c-438bdd7501c5" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 5.40550017447917); (3.88541416666667 : 5.40550017447917 : JumpStart); (4.05208083333333 : 5.40550017447917 : JumpEnd); (4.5 : 5.40550017447917); (4.5 : 4.8670068359375)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Suppliers/Suppliers_Products" />
+      <nodes>
+        <classShapeMoniker Id="62578f58-acbf-420e-b4ba-d0faed10b0c4" />
+        <classShapeMoniker Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 5.70599884375); (3.9687475 : 5.70599884375); (3.9687475 : 4.8670068359375)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/ShoesDataClassesDataContext/Suppliers/Suppliers_Products1" />
+      <nodes>
+        <classShapeMoniker Id="62578f58-acbf-420e-b4ba-d0faed10b0c4" />
+        <classShapeMoniker Id="09fc0ade-2da8-468a-be44-7bf283e46d8f" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
